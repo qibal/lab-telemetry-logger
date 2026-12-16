@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Build & binary artifacts (distribute via GitHub Releases)
+build/
+dist/
+wheels/
+*.spec
+*.exe
+*.zip
+
+# Runtime output & logs
+output/
+logs/
+logger.lock
+logger_error.log
+*.db
+*.csv
